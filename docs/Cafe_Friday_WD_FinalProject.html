@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafe Friday — Website Development Final Project</title>
+    <style>
+      @page { size: A4; margin: 16mm 18mm 18mm; }
+      * { box-sizing: border-box; }
+      body { margin: 0 auto; max-width: 800px; padding: 32px; color: #2b1630; background: #fff; font: 14px/1.5 Arial, sans-serif; }
+      .page { break-after: page; }
+      .page:last-child { break-after: auto; }
+      .eyebrow { margin: 0 0 10px; color: #795321; font-size: 12px; letter-spacing: 1.6px; font-weight: bold; }
+      h1 { margin: 0 0 12px; font: 42px/1.1 Georgia, serif; }
+      h2 { margin: 18px 0 7px; font: 21px/1.2 Georgia, serif; }
+      p { margin: 7px 0; }
+      a { color: #7c3d5c; overflow-wrap: anywhere; }
+      ul { margin: 8px 0; padding-left: 20px; }
+      li { margin-bottom: 5px; }
+      .subtitle { font-size: 17px; margin: 0 0 14px; }
+      .links { background: #fbf3ea; border-left: 4px solid #d9ae5b; padding: 11px 15px; margin: 16px 0; break-inside: avoid; }
+      .note { color: #5e505d; font-size: 12px; }
+      .wireframe { display: block; width: 100%; max-height: 195mm; margin: 16px auto; }
+      @media print {
+        body { max-width: none; padding: 0; font-size: 13px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        h1 { font-size: 38px; }
+        a { text-decoration: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="page">
+      <p class="eyebrow">IIMBx · WEBSITE DEVELOPMENT · FINAL PROJECT</p>
+      <h1>Cafe Friday</h1>
+      <p class="subtitle">Submitted by: Nikhil Singh Bisht</p>
+      <div class="links">
+        <p><strong>Live website:</strong> <a href="https://cafe-friday.vercel.app">https://cafe-friday.vercel.app</a></p>
+        <p><strong>GitHub repository:</strong> <a href="https://github.com/nnikhilBisht/cafe.friday">https://github.com/nnikhilBisht/cafe.friday</a></p>
+      </div>
+      <h2>Business details and needs</h2>
+      <p>Cafe Friday is a vegetarian cafe on the 2nd floor above Chanakya, Mall Road, Solan, Himachal Pradesh 173212. It serves coffee, shakes, desserts, pizza, pasta, momos, North Indian food, and other vegetarian dishes. Contact: <strong>+91 82199 72611</strong>.</p>
+      <p>The website focuses on presenting the cafe’s menu and atmosphere, supporting phone enquiries, and helping visitors find the entrance and location.</p>
+      <h2>Website goals and target audience</h2>
+      <p>The goals are to introduce the cafe, make its menu easy to browse, showcase its setting, and encourage visits. The target audience includes local residents, students, families, and travellers looking for vegetarian food and a cafe experience in Solan.</p>
+      <h2>Pages and required features</h2>
+      <ul>
+        <li><strong>Home:</strong> cafe introduction, menu highlights, room and gallery sections, guest review excerpts, and local Solan imagery.</li>
+        <li><strong>Full Menu:</strong> 221 dishes across seven cuisine groups, dish search, category links, prices, and menu-source information.</li>
+        <li><strong>Contact and navigation:</strong> mobile menu, address, opening hours, click-to-call, Google Maps directions, and Instagram link.</li>
+      </ul>
+      <h2>Design and branding decisions</h2>
+      <p>A Victorian-inspired Pahari style combines deep plum, cream, brass, and rose. Rozha One headings and Mukta body text complement ornamental borders, deodar trees, mountain scenes, and cafe photographs. The existing cafe logo is reused. Responsive layouts, parallax, illustrations, and a 3D coffee-and-food scene add character, with reduced-motion and WebGL fallback support.</p>
+      <h2>Tools, hosting, testing, and AI use</h2>
+      <p>The site uses React, HTML, CSS, JavaScript, SVG, and Vite, with Three.js, GSAP, and Lenis for visual effects. GitHub stores the code and Vercel hosts the website. Both pages, mobile and desktop layouts, navigation, and menu search/reset were checked. AI assisted with layout ideas, code, illustrations, and content drafting.</p>
+      <p class="note">Business information comes from public listings, including <a href="https://magicpin.in/Solan/Solan/Restaurant/Cafe-Friday/store/17a2a62/">Cafe Friday’s listing</a>. Menu prices use printed-menu and delivery-listing references and should be confirmed with the cafe. Photo sources are credited on the website.</p>
+    </section>
+    <section class="page">
+      <p class="eyebrow">WEBSITE STRUCTURE</p>
+      <h1>Wireframe</h1>
+      <p>The Home page contains the about, gallery, reviews, and contact sections. A separate Full Menu page supports detailed browsing. Shared navigation connects both pages; mobile content stacks vertically.</p>
+      <img class="wireframe" src="wireframe.svg" alt="Cafe Friday wireframe showing the Home and Full Menu pages, shared navigation, contact sections, and mobile layout." />
+    </section>
+  </body>
+</html>

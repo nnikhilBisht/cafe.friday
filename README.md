@@ -2,6 +2,9 @@
 
 A two-page React website (home and full menu) for Cafe Friday, a 100% vegetarian cafe on the 2nd floor above Chanakya, Mall Road, Solan, Himachal Pradesh.
 
+Source repository: [nnikhilBisht/cafe.friday](https://github.com/nnikhilBisht/cafe.friday).
+Live website: [cafe-friday.vercel.app](https://cafe-friday.vercel.app).
+
 ## Run
 
 Requires Node.js 20.19+ or 22.12+.
@@ -12,6 +15,12 @@ npm run dev
 ```
 
 For a production build, run `npm run build` and preview it with `npm run preview`. Deployable files are written to `dist/`. The relative Vite base works on Vercel, Netlify or a GitHub Pages project path.
+
+## Deployment and submission
+
+Hosted on Vercel as `cafe-friday` under `nnikhil080706-9305`. To redeploy after signing in to that account, run `npx vercel@68.0.0 deploy --prod --yes --archive=tgz`. Automatic GitHub deployments are not connected; the Vercel account needs a GitHub login connection first.
+
+`docs/Cafe_Friday_WD_FinalProject.pdf` contains the college write-up, wireframe, live website link, and GitHub link. Its editable source is `docs/Cafe_Friday_WD_FinalProject.html`. The roll number is intentionally omitted; rename the PDF with the required roll-number filename before submission.
 
 ## What moves, and where
 
@@ -49,7 +58,7 @@ Menu data lives in `src/data/fullMenu.js`, generated from public sources on 29 N
 Details come from the cafe's public listings (Google Maps, Justdial, Restaurant Guru, EazyDiner), November 2026. Confirm these with the owner before launch:
 
 - Phone +91 82199 72611, hours 10:30 am to 10:30 pm daily, Google rating 4.6 from over a thousand reviews.
-- Dishes are those named in guest reviews and listings. No prices are shown; add them in `src/data/menu.js` if the owner wants them.
+- Home-page highlights use dishes named in guest reviews and listings. The full menu includes source-labelled prices in `src/data/fullMenu.js`; confirm these with the owner when they change.
 - Review quotes are verbatim excerpts from public Google reviews, credited by first name and initial.
 - Features (Wi-Fi, outdoor seating, card payments, takeaway, delivery, booking) come from Restaurant Guru.
 - Photos: the cafe's own photos come from its Google Maps owner account (contributor 104055850626446196446), its magicpin listing (posted from @cafefridaysolan) and Zomato, used with the owner's approval. Solan hills and dusk photos are CC BY-SA from Wikimedia Commons; the Pahari miniature is CC0 from the Cleveland Museum of Art; the building at night is a guest photo from Google Maps (Divesh Verma). All are credited in the footer.

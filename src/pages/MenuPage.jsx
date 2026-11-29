@@ -202,7 +202,7 @@ export default function MenuPage() {
       </p>
 
       <p className="container menu-price-lead">
-        Prices in ₹. Dine-in prices from the printed menu where we have it, otherwise from Zomato.{" "}
+        Prices in ₹, from the printed menu and the cafe’s delivery listings.{" "}
         <a href="#menu-close-title">How prices work</a>
       </p>
 

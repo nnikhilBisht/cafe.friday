@@ -2,7 +2,7 @@
 // the cafe's printed menu as shown on District (mid-2026) and its live Zomato menu (29 Nov 2026).
 // Ask the owner to confirm prices before launch. Sections marked source: "printed" use dine-in prices.
 export const menuMeta = {
-  "priceNote": "Prices are in rupees. Momos, pizza, soups, North Indian mains, breads, sides and breakfast are from the cafe’s printed menu (mid-2026); everything else is from its Zomato listing (November 2026), where prices can run a little higher than at the table."
+  "priceNote": "Prices are in rupees, from the cafe’s printed menu (2026) and its delivery listings on magicpin and Zomato (November 2026). Where only Zomato lists a dish, its price can run a little higher than at the table."
 };
 
 export const menuCategories = [
@@ -18,12 +18,12 @@ export const menuCategories = [
         "items": [
           {
             "name": "Espresso",
-            "price": "₹129",
+            "price": "₹99",
             "description": "Strong and aromatic single shot espresso."
           },
           {
             "name": "Americano",
-            "price": "₹149",
+            "price": "₹129",
             "description": "Espresso diluted with hot water for a smooth finish."
           },
           {
@@ -33,12 +33,12 @@ export const menuCategories = [
           },
           {
             "name": "Cappuccino",
-            "price": "₹239",
+            "price": "₹199",
             "description": "Freshly brewed espresso with steamed milk foam."
           },
           {
             "name": "Cafe Latte",
-            "price": "₹239",
+            "price": "₹199",
             "description": "Smooth espresso blended with steamed milk."
           },
           {
@@ -98,12 +98,12 @@ export const menuCategories = [
         "items": [
           {
             "name": "Classic Cold Coffee",
-            "price": "₹189",
+            "price": "₹179",
             "description": "Chilled creamy cold coffee."
           },
           {
             "name": "Exotic Whipped Velvet Cold Coffee",
-            "price": "₹239",
+            "price": "₹199",
             "description": "Rich whipped cold coffee with velvety texture."
           },
           {
@@ -154,12 +154,12 @@ export const menuCategories = [
           },
           {
             "name": "Naughty Nutella Shake",
-            "price": "₹285",
+            "price": "₹199",
             "description": "Thick Nutella chocolate milkshake."
           },
           {
             "name": "Oreogasm Shake",
-            "price": "₹238",
+            "price": "₹199",
             "description": "Oreo biscuit milkshake topped with cookie crumbs."
           },
           {
@@ -615,7 +615,7 @@ export const menuCategories = [
           },
           {
             "name": "Spaghetti Aglio Olio Pasta",
-            "price": "₹428",
+            "price": "₹399",
             "description": "Italian spaghetti tossed with garlic, olive oil and herbs."
           },
           {
@@ -640,7 +640,7 @@ export const menuCategories = [
           },
           {
             "name": "Creamy Garlic Mushroom Spaghetti Pasta",
-            "price": "₹428",
+            "price": "₹399",
             "description": "Spaghetti served with creamy garlic mushroom sauce."
           },
           {
@@ -1396,7 +1396,7 @@ export const menuCategories = [
           },
           {
             "name": "Paneer Cheese Cutlet",
-            "price": "₹349",
+            "price": "₹299",
             "description": "Crispy golden cutlets stuffed with paneer and cheese."
           },
           {
@@ -1489,7 +1489,7 @@ export const menuCategories = [
         "items": [
           {
             "name": "Classic Lebanese Falafel Wrap",
-            "price": "₹238",
+            "price": "₹199",
             "description": "Authentic falafel wrap with fresh vegetables and sauces."
           },
           {
@@ -1509,12 +1509,12 @@ export const menuCategories = [
           },
           {
             "name": "Classic Paneer Tikka Roll",
-            "price": "₹238",
+            "price": "₹199",
             "description": "Soft roll stuffed with smoky paneer tikka filling."
           },
           {
             "name": "Creamy Soya Chaap Roll",
-            "price": "₹238",
+            "price": "₹199",
             "description": "Soft roll stuffed with creamy marinated soya chaap and fresh vegetables."
           },
           {
